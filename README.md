@@ -13,7 +13,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/builtbyfaiz/builtbyfaiz/main/terminal-dark.gif">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/builtbyfaiz/builtbyfaiz/main/terminal-light.gif">
-  <img width="650" alt="Terminal, cat profile.json: Name Muhammad Faizan Rasool. Location Lahore. Status CS Undergrad @ NUML '29. Focus Backend Engineering. Exp Decade in tech well spent. Build In Progress." src="https://raw.githubusercontent.com/builtbyfaiz/builtbyfaiz/main/terminal-dark.gif">
+  <img width="600" alt="Terminal, cat profile.json: Name Muhammad Faizan Rasool. Location Lahore. Status CS Undergrad @ NUML '29. Focus Backend Engineering. Exp Decade in tech well spent. Build In Progress." src="https://raw.githubusercontent.com/builtbyfaiz/builtbyfaiz/main/terminal-dark.gif">
 </picture>
 
 # **Stack**
@@ -58,7 +58,7 @@
 
 ### Muhammad Faizan Rasool (builtbyfaiz)
 
-I'm Muhammad Faizan Rasool, a Computer Science undergraduate at the National University of Modern Languages (NUML) in Lahore, Punjab, Pakistan, graduating in 2029. I've been tinkering with computers since 2016, a decade well spent.
+I'm Muhammad Faizan Rasool, a Computer Science undergraduate at the National University of Modern Languages (NUML) in Lahore, Punjab, Pakistan. I've been tinkering with computers since 2016, a decade well spent. Freelancing since 2024 as a QA and Virtual Assistant.
 
 I write C and C++, with a focus on systems-level programming and understanding how software works underneath. My main project is a 3D renderer built from scratch in C++ with raylib, made to learn spatial projection and the graphics rendering pipeline. I'm currently learning C# and .NET for backend software engineering.
 
